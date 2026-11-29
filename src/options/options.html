@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YT Quality Shortcuts</title>
+    <link rel="stylesheet" href="../ui.css" />
+  </head>
+  <body class="options">
+    <main class="page">
+      <h1 data-i18n="optTitle"></h1>
+      <p class="sub" data-i18n="optSubtitle"></p>
+
+      <fieldset>
+        <legend data-i18n="optShortcuts"></legend>
+        <div class="opt select">
+          <label for="modifier" data-i18n="optModifier"></label>
+          <select id="modifier">
+            <option value="alt">Alt</option>
+            <option value="alt+shift">Alt + Shift</option>
+            <option value="ctrl+shift">Ctrl + Shift</option>
+          </select>
+          <p data-i18n="optModifierDesc"></p>
+        </div>
+        <div class="opt">
+          <table id="keys" aria-label="Shortcuts"></table>
+        </div>
+        <div class="opt">
+          <label><input type="checkbox" id="toast" /><span data-i18n="optToast"></span></label>
+          <p data-i18n="optToastDesc"></p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend data-i18n="optPerf"></legend>
+        <div class="opt">
+          <label><input type="checkbox" id="blockCodecs" /><span data-i18n="optBlockCodecs"></span></label>
+          <p data-i18n="optBlockCodecsDesc"></p>
+          <div class="note" id="codec-note" hidden data-i18n="optCodecWarn"></div>
+        </div>
+        <div class="opt">
+          <label><input type="checkbox" id="reduceEffects" /><span data-i18n="optReduceEffects"></span></label>
+          <p data-i18n="optReduceEffectsDesc"></p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend data-i18n="optExperimental"></legend>
+        <div class="opt">
+          <label><input type="checkbox" id="focusPlayer" /><span data-i18n="optFocus"></span></label>
+          <p data-i18n="optFocusDesc"></p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend data-i18n="optAdvanced"></legend>
+        <div class="opt">
+          <label><input type="checkbox" id="debug" /><span data-i18n="optDebug"></span></label>
+          <p data-i18n="optDebugDesc"></p>
+        </div>
+      </fieldset>
+
+      <div class="actions">
+        <button id="reset" class="btn" type="button" data-i18n="optReset"></button>
+        <span id="saved" role="status" data-i18n="optSaved"></span>
+      </div>
+    </main>
+    <script src="../shared.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

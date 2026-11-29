@@ -1,0 +1,17 @@
+{
+  "name": "yt-quality-shortcuts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser extension: pin YouTube video quality with keyboard shortcuts.",
+  "license": "MIT",
+  "scripts": {
+    "lint": "eslint src scripts",
+    "check:locales": "node scripts/check-locales.js",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "extName": {
+    "message": "YT Kalite Kısayolları"
+  },
+  "extDescription": {
+    "message": "YouTube video kalitesini klavye kısayollarıyla sabitle: 1080p, 720p, 480p, 1440p, 2160p veya Otomatik."
+  },
+  "popupTitle": {
+    "message": "Video kalitesi"
+  },
+  "popupSettings": {
+    "message": "Ayarlar"
+  },
+  "modeAuto": {
+    "message": "Otomatik"
+  },
+  "optTitle": {
+    "message": "YT Kalite Kısayolları"
+  },
+  "optSubtitle": {
+    "message": "Değişiklikler otomatik kaydedilir ve açık YouTube sekmelerine uygulanır."
+  },
+  "optShortcuts": {
+    "message": "Kısayollar"
+  },
+  "optModifier": {
+    "message": "Değiştirici tuşlar"
+  },
+  "optModifierDesc": {
+    "message": "Bir kısayol tarayıcınız, sisteminiz veya klavye düzeninizle çakışıyorsa bunu değiştirin. Örneğin Linux'ta Chrome'da Alt + 1-8 sekme değiştirir."
+  },
+  "optToast": {
+    "message": "Ekranda mesaj göster"
+  },
+  "optToastDesc": {
+    "message": "Seçilen kaliteyi oynatıcının üzerinde kısa süre gösterir."
+  },
+  "optPerf": {
+    "message": "Performans"
+  },
+  "optBlockCodecs": {
+    "message": "H.264'ü tercih et (VP9 ve AV1'i engelle)"
+  },
+  "optBlockCodecsDesc": {
+    "message": "Eski donanımlarda GPU yükünü ve kare atlamayı azaltabilir. Değiştirdikten sonra YouTube sekmelerini yenileyin."
+  },
+  "optCodecWarn": {
+    "message": "YouTube 1440p ve 4K'yı çoğunlukla VP9 veya AV1 ile sunar. Bu seçenek açıkken bu kaliteler genellikle kullanılamaz."
+  },
+  "optReduceEffects": {
+    "message": "Görsel efektleri azalt"
+  },
+  "optReduceEffectsDesc": {
+    "message": "Ambient Mode parlamasını ve oynatıcıdaki gradyan katmanlarını gizler."
+  },
+  "optExperimental": {
+    "message": "Deneysel"
+  },
+  "optFocus": {
+    "message": "Video sayfalarında oynatıcıya odaklan"
+  },
+  "optFocusDesc": {
+    "message": "Ok tuşlarıyla ses ve ileri-geri sarma hemen çalışır. Yazı yazarken odağı asla çalmaz. Videoyu adres çubuğundan açarsanız tarayıcı odağı kendi arayüzünde tutabilir."
+  },
+  "optAdvanced": {
+    "message": "Gelişmiş"
+  },
+  "optDebug": {
+    "message": "Hata ayıklama günlüğü"
+  },
+  "optDebugDesc": {
+    "message": "Tanılama mesajlarını sayfa konsoluna yazar. [ytqk] ile filtreleyin."
+  },
+  "optReset": {
+    "message": "Ayarları sıfırla"
+  },
+  "optSaved": {
+    "message": "Kaydedildi"
+  },
+  "toastPinned": {
+    "message": "{q}p sabitlendi"
+  },
+  "toastAuto": {
+    "message": "Otomatik kalite"
+  },
+  "toastFallback": {
+    "message": "{q}p yok, {h}p oynatılıyor"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "extName": {
+    "message": "YT Quality Shortcuts"
+  },
+  "extDescription": {
+    "message": "Pin video quality on YouTube with keyboard shortcuts: 1080p, 720p, 480p, 1440p, 2160p or Auto."
+  },
+  "popupTitle": {
+    "message": "Video quality"
+  },
+  "popupSettings": {
+    "message": "Settings"
+  },
+  "modeAuto": {
+    "message": "Auto"
+  },
+  "optTitle": {
+    "message": "YT Quality Shortcuts"
+  },
+  "optSubtitle": {
+    "message": "Changes are saved automatically and apply to open YouTube tabs."
+  },
+  "optShortcuts": {
+    "message": "Shortcuts"
+  },
+  "optModifier": {
+    "message": "Modifier keys"
+  },
+  "optModifierDesc": {
+    "message": "Change this if a shortcut clashes with your browser, system or keyboard layout. For example, Alt + 1-8 switches tabs in Chrome on Linux."
+  },
+  "optToast": {
+    "message": "Show on-screen message"
+  },
+  "optToastDesc": {
+    "message": "Briefly shows the chosen quality over the player."
+  },
+  "optPerf": {
+    "message": "Performance"
+  },
+  "optBlockCodecs": {
+    "message": "Prefer H.264 (block VP9 and AV1)"
+  },
+  "optBlockCodecsDesc": {
+    "message": "Can reduce GPU load and dropped frames on older hardware. Reload YouTube tabs after changing it."
+  },
+  "optCodecWarn": {
+    "message": "YouTube mostly serves 1440p and 4K as VP9 or AV1. With this on, those qualities are usually unavailable."
+  },
+  "optReduceEffects": {
+    "message": "Reduce visual effects"
+  },
+  "optReduceEffectsDesc": {
+    "message": "Hides the Ambient Mode glow and the gradient overlays on the player."
+  },
+  "optExperimental": {
+    "message": "Experimental"
+  },
+  "optFocus": {
+    "message": "Focus the player on video pages"
+  },
+  "optFocusDesc": {
+    "message": "Lets the arrow keys control volume and seeking right away. It never takes focus while you are typing. If you open a video from the address bar, the browser may keep focus in its own interface."
+  },
+  "optAdvanced": {
+    "message": "Advanced"
+  },
+  "optDebug": {
+    "message": "Debug logging"
+  },
+  "optDebugDesc": {
+    "message": "Writes diagnostic messages to the page console. Filter by [ytqk]."
+  },
+  "optReset": {
+    "message": "Reset settings"
+  },
+  "optSaved": {
+    "message": "Saved"
+  },
+  "toastPinned": {
+    "message": "{q}p pinned"
+  },
+  "toastAuto": {
+    "message": "Auto quality"
+  },
+  "toastFallback": {
+    "message": "{q}p unavailable, playing {h}p"
+  }
+}
