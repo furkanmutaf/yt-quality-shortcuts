@@ -6,6 +6,9 @@ YouTube video kalitesini tek tuşla sabitle. **Alt + 1** 1080p, **Alt + 0** Otom
 
 > YouTube veya Google ile bağlantılı, onaylı ya da sponsorlu değildir. "YouTube", Google LLC'nin ticari markasıdır.
 
+![Klavye kısayollarıyla 480p, 720p, 1080p ve 1440p arasında geçiş](docs/demo.gif)
+
+*Kısayollarla kalite değiştirme. Soldaki panel YouTube'un "Ayrıntılı istatistikler" paneli; çözünürlük satırı değişimi gösteriyor.*
 ## Kısayollar
 
 Varsayılan değiştirici tuş **Alt**'tır (ayarlardan değiştirilebilir).

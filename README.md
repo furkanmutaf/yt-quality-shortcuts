@@ -6,6 +6,9 @@ Pin YouTube video quality with one keystroke. Press **Alt + 1** for 1080p, **Alt
 
 > Not affiliated with, endorsed by or sponsored by YouTube or Google. "YouTube" is a trademark of Google LLC.
 
+![Switching between 480p, 720p, 1080p and 1440p with keyboard shortcuts](docs/demo.gif)
+
+*Switching quality with the shortcuts. The panel on the left is YouTube's "Stats for nerds"; its resolution line shows the change actually happening.*
 ## Shortcuts
 
 Default modifier is **Alt** (changeable in settings).
